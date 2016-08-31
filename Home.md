@@ -6,7 +6,7 @@ https://docs.google.com/document/d/1K_QHx_lBdTf2EhjfmlT5ejDB_CIZYXX6R-hZM26opkk/
 ***
 
 ## Goal:
-* Improved ability for*  businesses and residents to request and receive City services across multiple departments
+* Improved ability for businesses and residents to request and receive City services across multiple departments
 * Improved experience, for both novice and experienced users, in navigating City services
 * Improved clarity of language around city requirements for ordinary users
 * Improved access to City services across physical and digital channels (web, phone, in-person)
@@ -25,7 +25,7 @@ Approval Team: Greg Hand, Greg Pepper, Terri Roberts, Stacey Wuest
 
 ***
 
-##File location: 
+##File locations: 
 Main Google Drive location
 https://drive.google.com/drive/folders/0B00g1PaVsQ00UTVPa2Vmbmd6QVk
 
