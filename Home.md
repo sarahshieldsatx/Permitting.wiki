@@ -19,8 +19,8 @@ https://docs.google.com/document/d/1K_QHx_lBdTf2EhjfmlT5ejDB_CIZYXX6R-hZM26opkk/
 ***
 
 ##Team:
-Core team: Julia Byron, Lincoln Neiger, Surya Rathanlal, Amita Rajagopalan, Surya Rathanlal, Julia Robbins, David Rodriguez, Richard Russell, Sarah Shields, Anne Whitlock
-Project Owners: Greg Hand, Stacey Wuest
+Core team: Julia Byron, Lincoln Neiger, Surya Rathanlal, Amita Rajagopalan, Surya Rathanlal, Julia Robbins, David Rodriguez, Richard Russell, Sarah Shields, Anne Whitlock<br>
+Project Owners: Greg Hand, Stacey Wuest<br>
 Approval Team: Greg Hand, Greg Pepper, Terri Roberts, Stacey Wuest
 
 ***
@@ -31,3 +31,6 @@ https://drive.google.com/drive/folders/0B00g1PaVsQ00UTVPa2Vmbmd6QVk
 
 Sharepoint
 XXXTBD
+
+Trello: 
+https://trello.com/dsd29
