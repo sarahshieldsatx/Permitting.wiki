@@ -1,4 +1,4 @@
-Welcome to the Permitting wiki!
+## Welcome to the Permitting wiki!
 ***
 ## Fellowship Agreement:
 https://docs.google.com/document/d/1K_QHx_lBdTf2EhjfmlT5ejDB_CIZYXX6R-hZM26opkk/edit
