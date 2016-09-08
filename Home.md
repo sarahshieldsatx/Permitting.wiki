@@ -30,7 +30,7 @@ Main Google Drive location
 https://drive.google.com/drive/folders/0B00g1PaVsQ00UTVPa2Vmbmd6QVk
 
 Sharepoint
-XXXTBD
+http://coaspweb1.coacd.org/sites/PDR/ITWork/userex/_layouts/15/start.aspx#/SitePages/Home.aspx
 
 Trello: 
 https://trello.com/dsd29
